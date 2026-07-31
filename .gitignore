@@ -1,0 +1,17 @@
+res*/
+Ztest.ipynb
+test.ipynb
+__pycache__/
+logs*/
+*.pyc
+
+data/alfworld/*/
+outputs/
+config/api_key.yaml
+
+test.sh
+test*.ipynb
+yh*
+*.tar.gz
+radar_fig/
+.DS_Store
